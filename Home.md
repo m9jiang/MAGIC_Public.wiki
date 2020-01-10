@@ -1,1 +1,3 @@
-Welcome to the MAGIC_Public wiki!
+# MAGIC Wiki Portal
+***
+Welcome to the MAGIC Wiki. This site documents the MAGIC system being developed in the [[http://vip.uwaterloo.ca|Vision and Image Processing Lab]] of the Department of Systems Design Engineering at the University of Waterloo. This Wiki contains information for several different audiences. To help you get to the information you need, please select a choice in the following sections. ===== MAGIC Users ===== [[user:start|MAGIC User Portal]] ===== MAGIC Team Members ===== [[internal:start|MAGIC Internal Portal]] [[internal:admin|Instructions for this administering this wiki]]
