@@ -1,5 +1,5 @@
 ## Algorithms
-* [IRGS](https://github.com/m9jiang/MAGIC_Public/wiki/test)
+* [IRGS](https://github.com/m9jiang/MAGIC_Public/wiki/IRGS)
     * [IRGS_SVM](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
     * [Multi-IRGS](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
     * [Polarimetric-IRGS](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
