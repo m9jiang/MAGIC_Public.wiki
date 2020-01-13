@@ -77,12 +77,12 @@ The resolution was to not update merged region statistics for cases where merged
 
 ## Variants
 
-IRGS variants are described in [Yu and Clausi <sup>1</sup>](Ref1)
+IRGS variants are described in [Yu and Clausi <sup>1</sup>]()
 * **CMLL**: Constant Multi-Level Logistic maintains a constant bias between class statistics and the
 spatial context. This bias is set using Beta1 in the GUI.
 * **GIEP**: Graduated Increase Edge Penalty. The main difference from IRGS is that GIEP does not
 merge regions but instead continues to work with many smaller regions.
-* **VMLL**: Variable Multi-Level Logistic. Published by [Yu and Clausi <sup>2</sup>](Ref2)
+* **VMLL**: Variable Multi-Level Logistic. Published by [Yu and Clausi <sup>2</sup>]()
 
 ### VMLL Parameters
 VMLL introduces a new function labelled alpha() that biases the energy term in favour of class statistics vs spatial context. The alpha() function has two user defined constants:
