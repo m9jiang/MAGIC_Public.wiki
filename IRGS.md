@@ -24,6 +24,7 @@ These were used for research and should be left alone.
 | Outer Iteration | ITERNUM | Number of IRGS iterations (labeling + region merging). |
 
 ## Beta Mode Parameters
+
 | GUI Name | Command line name | Description |
 |-----------------|-------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Cluster |  | Method by which the Beta parameter is set. Beta controls the weight of the spatial context model, so higher<br>beta leads to smoother and more contiguous segmentations. <br><br>FIXED sets the beta value to be exactly equal to Beta1.<br><br>MLFIXED  estimates  the  appropriate  beta  at  each  IRGS  iteration  to  preserve  the  complexity  of  the  previous<br>intermediate segmentation result. In other words, at any given IRGS iteration, the algorithm looks at the result<br>of the step and chooses a beta that is statistically most likely to give the same level of detail.<br><br>MLFISH  combines  MLFIXED  with  an  adjustment  based  on  the  separability  of  classes  (as  measured  by  the<br>FISHER  criterion).  When  the  classes  are  highly  separable,  this  indicates  that  the  spatial  context  model  is  not<br>weighted  strongly  (i.e.  at  the  beginning  of  the  segmentation).  Thus,  beta  is  made  larger  to  drive  the<br>segmentation  towards  more  spatial  context  weighting.  When  the  separability  is  low,  then  the  spatial  context<br>model is weighted strongly, so the algorithm backs off on using the spatial context. |
@@ -45,6 +46,7 @@ These were used for research and should be left alone.
 
 ## Initialization Method Parameters
 Controls the method by which IRGS is initialized with initial labels.
+
 | GUI Name | Command line name | Description |
 |--------------------|-------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Sub Method 1 |  | The main method for initializing IRGS.<br><br>GMM_PIXEL finds an initial solution with expectation maximization on a Gaussian mixture model.<br><br>KM_PIXEL runs K-means on the pixels.<br><br>KM_REGION runs K-means on the watershed regions.<br><br>RAND1 assigns initial labels by assigning random means and performing simple clustering. <br><br>RAND2 assigns each region a random label. <br><br>KM_REGION is recommended. |
@@ -52,6 +54,7 @@ Controls the method by which IRGS is initialized with initial labels.
 
 ## Memory Requirements
 The memory requirements for IRGS for a given image size is as follows:
+
 | Image Size | Memory Requirement | Measured or Estimated |
 |---------------|--------------------|-----------------------|
 | 500 x 500 | 30 MB | Measured |
@@ -60,6 +63,7 @@ The memory requirements for IRGS for a given image size is as follows:
 | 3000 x 3000 | 1 GB | Measured |
 | 5000 x 5000 | 2.7 GB | Estimated |
 | 10000 x 10000 | 12 GB | Estimated |
+
 These requirements are for the basic algorithm; the computer running IRGS will need at least an additional
 1GB above the required amount in order to function properly. The memory requirements seem to be O(N)
 where N is the total number of pixels.
@@ -73,24 +77,25 @@ The resolution was to not update merged region statistics for cases where merged
 
 ## Variants
 
-IRGS variants are described in Yu and Clausi1)
+IRGS variants are described in [Yu and Clausi <sup>1</sup>](Ref1)
 * **CMLL**: Constant Multi-Level Logistic maintains a constant bias between class statistics and the
 spatial context. This bias is set using Beta1 in the GUI.
 * **GIEP**: Graduated Increase Edge Penalty. The main difference from IRGS is that GIEP does not
 merge regions but instead continues to work with many smaller regions.
-* **VMLL**: Variable Multi-Level Logistic. Published by Deng and Clausi. 2)
+* **VMLL**: Variable Multi-Level Logistic. Published by [Yu and Clausi <sup>2</sup>](Ref2)
 
 ### VMLL Parameters
 VMLL introduces a new function labelled alpha() that biases the energy term in favour of class statistics vs spatial context. The alpha() function has two user defined constants:
+
 | GUI Name | Command line name | Description |
 |------------------------|-------------------|-------------------------------------------------|
 | Alpha Selector: Alpha1 |  | Weighting term that dominates early iterations. |
 | Alpha Selector: Alpha2 |  | Weighting term that dominates later iterations. |
 
 ## References
-[Yu, Q., and D. A. Clausi, "IRGS: Image segmentation using edge penalties and region growing", IEEE Transactions on Pattern Analysis and Machine Intelligence, vol. 30, pp. 2126 - 2139, 2008.](https://uwaterloo.ca/vision-image-processing-lab/sites/ca.vision-image-processing-lab/files/uploads/files/image_segmentation_using_edge_penalties_and_region_growing.pdf)
+<span id="Ref1"> 1. [Yu, Q., and D. A. Clausi, "IRGS: Image segmentation using edge penalties and region growing", IEEE Transactions on Pattern Analysis and Machine Intelligence, vol. 30, pp. 2126 - 2139, 2008.](https://uwaterloo.ca/vision-image-processing-lab/sites/ca.vision-image-processing-lab/files/uploads/files/image_segmentation_using_edge_penalties_and_region_growing.pdf) </span>
 
-[Yu, Q., and D. A. Clausi, "SAR sea-ice image analysis based on iterative region growing using semantics", IEEE Transactions on Geoscience and Remote Sensing, vol. 45, pp. 3919 - 3931, 2007.](https://uwaterloo.ca/vision-image-processing-lab/sites/ca.vision-image-processing-lab/files/uploads/files/sar_sea-ice_image_analysis_based_on_iterative_region_growing_using_semantics.pdf)
+<span id="Ref2"> 2. [Yu, Q., and D. A. Clausi, "SAR sea-ice image analysis based on iterative region growing using semantics", IEEE Transactions on Geoscience and Remote Sensing, vol. 45, pp. 3919 - 3931, 2007.](https://uwaterloo.ca/vision-image-processing-lab/sites/ca.vision-image-processing-lab/files/uploads/files/sar_sea-ice_image_analysis_based_on_iterative_region_growing_using_semantics.pdf) </span>
 
 
 
