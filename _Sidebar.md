@@ -1,7 +1,7 @@
 ## Algorithms
 
 * [IRGS](https://github.com/m9jiang/MAGIC_Public/wiki/IRGS)
-    * [IRGS_SVM]()
+    * [IRGS_SVM](https://github.com/m9jiang/MAGIC_Public/wiki/IRGS_SVM)
     * [Multi-IRGS](t)
     * [Polarimetric-IRGS]()
 * [Texture features]()
