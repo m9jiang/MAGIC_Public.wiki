@@ -2,7 +2,7 @@
 
 * [IRGS](https://github.com/m9jiang/MAGIC_Public/wiki/IRGS)
     * [IRGS_SVM](https://github.com/m9jiang/MAGIC_Public/wiki/IRGS_SVM)
-    * [Multi-IRGS]()
+    * [Multi-IRGS](https://github.com/m9jiang/MAGIC_Public/wiki/Multi-IRGS)
     * [Polarimetric IRGS](https://github.com/m9jiang/MAGIC_Public/wiki/Polarimetric-IRGS)
 * [Texture features](https://github.com/m9jiang/MAGIC_Public/wiki/Texture-Features)
 
