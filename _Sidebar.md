@@ -6,10 +6,17 @@
     * [Polarimetric IRGS](https://github.com/m9jiang/MAGIC_Public/wiki/Polarimetric-IRGS)
 * [Texture features](https://github.com/m9jiang/MAGIC_Public/wiki/Texture-Features)
 
-## Migration Guide
+## File formats
 
-* [3.0 Migration Guide]()
-* [2.0 Migration Guide]()
+* [Bil format]()
+* [Land mask]()
+
+## MAGIC
+* [Getting Started With MAGIC]()
+* [download]()
+* [Defconfig.xml Configuration File]()
+
+
 
 ## Communication
 
