@@ -21,16 +21,16 @@
 
 * [START](https://github.com/m9jiang/MAGIC_Public/wiki/MAGIC-User-Portal)
 * [Calibrating RADARSAT-1](https://github.com/m9jiang/MAGIC_Public/wiki/Calibrating-RADARSAT-1)
-* [Calibrating-RADARSAT-2](https://github.com/m9jiang/MAGIC_Public/wiki/Calibrating-RADARSAT-1)
-* [Image Preprocessing]()
-* [Multi-image]()
-* [Multivariate Converter]()
-* [RADRASAT]()
-* [Sample Scenes]()
-* [Sentinel]()
-* [Shape Files]()
-* [Sigrid 3]()
-* [Troubleshooting]()
+* [Calibrating RADARSAT-2](https://github.com/m9jiang/MAGIC_Public/wiki/Calibrating-RADARSAT-1)
+* [Image Preprocessing](https://github.com/m9jiang/MAGIC_Public/wiki/Image-Preprocessing)
+* [Ingesting Multiple Images](https://github.com/m9jiang/MAGIC_Public/wiki/Ingesting-Multiple-Images)
+* [Multivariate Converter](https://github.com/m9jiang/MAGIC_Public/wiki/Multivariate-Converter)
+* [RADRASAT 1 and 2](https://github.com/m9jiang/MAGIC_Public/wiki/Using-RADARSAT-1-and-RADARSAT-2)
+* [Sample Scenes](https://github.com/m9jiang/MAGIC_Public/wiki/Sample-Scenes)
+* [Sentinel-1](https://github.com/m9jiang/MAGIC_Public/wiki/Using-Sentinel-1)
+* [Shape Files](https://github.com/m9jiang/MAGIC_Public/wiki/Shape-Files)
+* [SIGRID-3](https://github.com/m9jiang/MAGIC_Public/wiki/SIGRID-3)
+* [Troubleshooting](https://github.com/m9jiang/MAGIC_Public/wiki/Troubleshooting-Problems)
 
 
 
