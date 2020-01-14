@@ -4,7 +4,7 @@
     * [IRGS_SVM](https://github.com/m9jiang/MAGIC_Public/wiki/IRGS_SVM)
     * [Multi-IRGS](t)
     * [Polarimetric-IRGS]()
-* [Texture features]()
+* [Texture features](https://github.com/m9jiang/MAGIC_Public/wiki/Texture-Features)
 
 ## Migration Guide
 
