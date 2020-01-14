@@ -12,8 +12,9 @@
 * [Land mask]()
 
 ## MAGIC
-* [Getting Started With MAGIC]()
+
 * [download]()
+* [Getting Started With MAGIC](https://github.com/m9jiang/MAGIC_Public/wiki/Getting-Started-With-MAGIC)
 * [Defconfig.xml Configuration File]()
 
 
