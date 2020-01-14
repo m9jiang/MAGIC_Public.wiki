@@ -8,14 +8,14 @@
 
 ## File formats
 
-* [Bil format]()
-* [Land mask]()
+* [Bil format](https://github.com/m9jiang/MAGIC_Public/wiki/BIL-File-Format)
+* [Land mask](https://github.com/m9jiang/MAGIC_Public/wiki/Land-Mask-File-Format)
 
 ## MAGIC
 
-* [download]()
+* [Download](https://github.com/m9jiang/MAGIC_Public/wiki/Download-Latest-MAGIC-Release)
 * [Getting Started With MAGIC](https://github.com/m9jiang/MAGIC_Public/wiki/Getting-Started-With-MAGIC)
-* [Defconfig.xml Configuration File]()
+* [Defconfig.xml Configuration File](https://github.com/m9jiang/MAGIC_Public/wiki/Defconfig.xml-Configuration-File)
 
 
 
