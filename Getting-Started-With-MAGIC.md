@@ -32,7 +32,6 @@ When you have selected IRGS (Segmentation -> MRF Based -> IRGS), a [[user:algori
 == Saving Segmentation Results ==
 
 Segmentation results can be saved by the appropriate menu item or clicking the appropriate toolbar button. MAGIC will save to the same directory as the image file that you opened but it will create a separate subdirectory for the segmentation result:
-
 <code><pre>
 [ImageName]_Result/Result_###
 </code></pre>
