@@ -37,11 +37,11 @@
 
 ## Communication
 
-* [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
-* [Ask a question](http://stackoverflow.com/search?q=kingfisher)
-* [Submit an issue](https://github.com/onevcat/Kingfisher/issues/new)
-* [Open a pull request](https://github.com/onevcat/Kingfisher/compare)
+* [FAQ](https://github.com/m9jiang/MAGIC_Public/wiki/)
+* [Ask a question](https://github.com/m9jiang/MAGIC_Public/wiki/)
+* [Submit an issue](https://github.com/m9jiang/MAGIC_Public/issues/new)
+* [Open a pull request](https://github.com/m9jiang/MAGIC_Public/wiki/)
 
 ## Information
 
-* [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
+* [Change Log](https://github.com/m9jiang/MAGIC_Public/wiki/)
